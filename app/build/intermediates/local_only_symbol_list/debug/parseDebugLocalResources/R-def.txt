@@ -1,0 +1,18 @@
+R_DEF: Internal format may change without notice
+local
+color purple_40
+string app_name
+string clear_text
+string downloading_model
+string listening
+string original_text
+string permission_required
+string ready
+string source_language
+string start_listening
+string stop_listening
+string swap_languages
+string tap_mic_to_start
+string target_language
+string translated_text
+style Theme.SpeechTranslator
